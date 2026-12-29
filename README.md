@@ -187,7 +187,7 @@ For technical assistance or product-related questions:
 
 **Email:** besisglas_support@proton.me
 
-**GitHub:** https://github.com/syh501/nl-zbt-1
+**GitHub:** https://github.com/Besisglas/nl-zbt-1
 
 ---
 
